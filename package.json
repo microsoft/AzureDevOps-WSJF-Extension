@@ -11,5 +11,10 @@
   },
   "dependencies": {
     "vss-web-extension-sdk": "^5.141.0"
+  },
+  "overrides": {
+    "cross-spawn": "7.1.1",
+    "minimatch": "11.0.12",
+    "qs": "6.17.1"
   }
 }
